@@ -13,13 +13,13 @@ This project analyzes Spotify music data to identify trends in track popularity,
 - **Domain:** Music & Entertainment Analytics
 ## 🛠️ Tool Used
 - Microsoft Power BI
-# 🧹 Data Preparation
+## 🧹 Data Preparation
 - Checking and handling missing values.
 - Removing duplicate records.
 - Converting track duration from milliseconds to minutes.
 - Validating popularity scores.
 - Standardizing categorical columns.
-📊 Power BI Dashboard
+## 📊 Power BI Dashboard
 The interactive dashboard provides an overview of music streaming analytics.
 Key Performance Indicators (KPIs)
 - Total Tracks: 114K
@@ -27,7 +27,7 @@ Key Performance Indicators (KPIs)
 - Average Popularity: 33.24
 - Total Artists: 31K
 - Average Duration: 3.80 minutes
-# Dashboard Visualizations
+## Dashboard Visualizations
 ## Audio Features Comparison by Genre
 Compares average danceability, valence, and energy across genres.
 ## Total Tracks by Popularity Category
