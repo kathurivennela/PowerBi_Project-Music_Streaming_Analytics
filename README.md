@@ -41,10 +41,10 @@ Identifies genres with the highest average popularity.
 ### Explicit vs Non-Explicit Tracks
 Compares the distribution of explicit and non-explicit songs.
 📁 Project Files
-File                      Description
-music_data.pbix         Power BI dashboard project
-README.md               Project documentation
-Dashboard Screenshot    Visual representation of the dashboard
+- File                    Description
+- music_data.pbix         Power BI dashboard project
+- README.md               Project documentation
+- Dashboard Screenshot    Visual representation of the dashboard
 ## 💡 Outcome
 This project demonstrates how music streaming data can be explored and visualized to identify patterns in track popularity, genre performance, artist contributions, and audio characteristics.
 The interactive Power BI dashboard makes it easier to explore music data and understand streaming trends through visual analytics.
