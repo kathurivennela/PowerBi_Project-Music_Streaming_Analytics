@@ -13,6 +13,7 @@ The project uses Exploratory Data Analysis (EDA) and Power BI visualizations to 
 - **Dataset:** Spotify Tracks Dataset
 - **Domain:** Music & Entertainment Analytics
 ## 🛠️ Tool Used
+- Microsoft Excel
 - Microsoft Power BI
 ## 🧹 Data Preparation
 - Checking and handling missing values.
