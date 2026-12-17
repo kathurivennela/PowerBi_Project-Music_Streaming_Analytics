@@ -48,4 +48,3 @@ The interactive Power BI dashboard makes it easier to explore music data and und
 
 **Project Type:** Data Analysis & Visualization  
 **Domain:** Music & Entertainment Analytics  
-**Technology:** Microsoft Power BI
